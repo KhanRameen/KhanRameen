@@ -1,4 +1,4 @@
-<h1 align="left">hey there, rameen here 🍜</h1>
+<h1 align="left"> Miso Rameen 🍜</h1>
 
 
 <img align="right" height="190" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGp6ZmE3b3h1MHEyd3BhZmp3MTE5NWY1b2lnM3IweHhyamYxODE4cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RNQ0qRIwGek48/giphy.gif"  />
