@@ -1,7 +1,9 @@
 <h1 align="left"> Miso Rameen 🍜</h1>
 
 
-<img align="right" height="190" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGp6ZmE3b3h1MHEyd3BhZmp3MTE5NWY1b2lnM3IweHhyamYxODE4cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RNQ0qRIwGek48/giphy.gif"  />
+<!-- <img align="right" height="190" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGp6ZmE3b3h1MHEyd3BhZmp3MTE5NWY1b2lnM3IweHhyamYxODE4cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RNQ0qRIwGek48/giphy.gif"  /> -->
+<img src="https://git-wrapped.com/api/github/wrapped-card?username=KhanRameen&theme=0)](https://git-wrapped.com/profiles/KhanRameen"/>
+
 
 <h3 align="left">* current chaos</h3>
 
@@ -48,24 +50,11 @@
 
 <br clear="both">
 
-<h3 align="left">* most used languages</h3>
+<!-- <h3 align="left">* most used languages</h3>
 <div align="left">
-<!--   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=khanrameen&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=black&hide_border=true&order=2" height="170" alt="languages graph"  /> -->
-  <!-- <picture>
-  <source 
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=khanrameen&theme=github_dark&hide_border=true&layout=compact&langs_count=5&hide_title=true" 
-    media="(prefers-color-scheme: dark)" />
-  <source 
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=khanrameen&theme=default&hide_border=true&layout=compact&langs_count=5&hide_title=true" 
-    media="(prefers-color-scheme: light)" />
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=khanrameen&theme=default&hide_border=true&layout=compact&langs_count=5&hide_title=true" 
-    height="170" 
-    alt="languages graph" />
-</picture> -->
 
   <p align="left">
   <img src="https://github-toplang-stats.vercel.app/api/stats?username=KhanRameen&theme=totoro&hide=css"/>
 </p>
 
-</div>
+</div> -->
